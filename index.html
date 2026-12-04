@@ -353,28 +353,36 @@ footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
 <section class="band" id="planos"><div class="wrap">
 <div class="split"><div><p class="kicker">Arquitectura e interiorismo</p><h2>Desarrollo de planos.</h2></div><p class="lead">Planos de obra para que el contratista construya y planos de fabricación para que el taller produzca el mobiliario, sin errores de interpretación.</p></div>
 <div class="plans">
-<div class="sheet"><svg viewBox="0 0 640 460" role="img" aria-label="Lámina de ejemplo: planta de mobiliario acotada de una cocina en L">
+<div class="sheet"><svg viewBox="0 0 640 460" role="img" aria-label="Lámina de ejemplo: planta de mobiliario acotada de una cocina en L, con muebles bajos, reposteros altos, isla, lavadero, cocina, refrigeradora, puerta y ventana">
 <defs><pattern id="gr" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#1f3a52" stroke-width=".6"/></pattern></defs>
 <rect width="640" height="460" rx="14" fill="#0f2233"/><rect width="640" height="460" rx="14" fill="url(#gr)"/>
 <g fill="none" stroke="#e8eef3" stroke-linejoin="round">
 <path d="M90 70H470V390H90Z" stroke-width="7"/>
-<path d="M90 160V250" stroke="#0f2233" stroke-width="9"/><path d="M84 160V250M96 160V250" stroke-width="1.5"/>
+<path d="M90 160V250" stroke="#0f2233" stroke-width="9"/><path d="M84 160V250M96 160V250M90 160V250" stroke-width="1.2"/>
 <path d="M380 390H460" stroke="#0f2233" stroke-width="9"/><path d="M380 390A80 80 0 0 1 460 310" stroke-width="1.2" stroke-dasharray="4 4"/><path d="M460 390V310" stroke-width="1.5"/>
-<g stroke-width="1.6"><rect x="94" y="74" width="306" height="56"/><rect x="94" y="130" width="56" height="190"/><rect x="400" y="74" width="66" height="60"/>
-<rect x="230" y="210" width="150" height="70"/><path d="M146 74V130M200 74V130M254 74V130M308 74V130M354 74V130M94 194H150M94 258H150"/>
+<g stroke-width="1.6"><path d="M94 130H150V320H94M150 130H400V74"/><rect x="400" y="74" width="66" height="60"/><path d="M400 134L466 74" stroke-width="1"/>
+<rect x="230" y="210" width="150" height="70"/>
 <rect x="166" y="84" width="60" height="36" rx="6"/><circle cx="196" cy="102" r="5"/><rect x="290" y="82" width="54" height="40" rx="3"/>
 <circle cx="303" cy="94" r="7"/><circle cx="331" cy="94" r="7"/><circle cx="303" cy="112" r="6"/><circle cx="331" cy="112" r="6"/></g>
+<g stroke-width="1.1" stroke-dasharray="5 4" stroke="#9fd0f0"><path d="M94 106H280V74M156 74V106M218 74V106"/><path d="M354 74V106H400"/><path d="M280 110H354V74"/><path d="M280 110L354 74M280 74L354 110" stroke-width=".8"/><path d="M94 256H126V320"/></g>
 <g stroke-width="1.2"><circle cx="255" cy="300" r="13"/><circle cx="305" cy="300" r="13"/><circle cx="355" cy="300" r="13"/></g>
+</g>
+<g font-family="Archivo,sans-serif" font-size="10" font-weight="600" fill="#9fb4c4" letter-spacing=".06em" text-anchor="middle">
+<text x="196" y="143">LAV.</text><text x="317" y="143">COC. + CAMPANA</text><text x="433" y="150">REF.</text>
+<text x="305" y="250">ISLA</text><text x="125" y="192" transform="rotate(-90 125 192)">MUEBLE BAJO</text>
+<text x="420" y="378">P-1</text><text x="72" y="209" text-anchor="end">V-1</text>
 </g>
 <g stroke="#c4915c" stroke-width="1.2" fill="#c4915c" font-family="Archivo,sans-serif" font-size="15">
 <path d="M90 40H470M90 34V46M470 34V46"/><text x="280" y="32" text-anchor="middle" stroke="none">4.20</text>
 <path d="M500 70V390M494 70H506M494 390H506"/><text x="516" y="236" stroke="none">3.60</text>
-<path d="M94 140H400" stroke-dasharray="3 4"/><text x="247" y="156" text-anchor="middle" stroke="none" font-size="13">tramo 2.80</text>
-<path d="M230 200H380M230 194V206M380 194V206"/><text x="305" y="196" text-anchor="middle" stroke="none" font-size="13">isla 1.50</text>
+<path d="M94 58H400M94 53V63M400 53V63"/><text x="247" y="54" text-anchor="middle" stroke="none" font-size="12">tramo 3.38</text>
+<path d="M230 200H380M230 194V206M380 194V206"/><text x="305" y="196" text-anchor="middle" stroke="none" font-size="12">isla 1.65</text>
 </g>
 <g font-family="Archivo,sans-serif" fill="#e8eef3"><rect x="400" y="404" width="230" height="46" fill="none" stroke="#e8eef3" stroke-width="1.2"/>
 <text x="412" y="424" font-size="14" font-weight="700">Planta de mobiliario</text><text x="412" y="442" font-size="12" fill="#9fb4c4">Esc. 1:50 · Lámina A-02 · Muestra</text>
-<text x="96" y="430" font-size="12" fill="#9fb4c4">N.P.T. ±0.00 · Cotas en metros</text></g>
+<g font-size="10.5" fill="#9fb4c4"><path d="M96 410H124" stroke="#e8eef3" stroke-width="1.6"/><text x="132" y="414">Mueble bajo y tablero (corte a 1.20 m)</text>
+<path d="M96 425H124" stroke="#9fd0f0" stroke-width="1.1" stroke-dasharray="5 4"/><text x="132" y="429">Repostero alto y campana, sobre el corte</text>
+<text x="96" y="446">N.P.T. ±0.00 · Cotas en metros</text></g></g>
 </svg></div>
 <div class="deliv">
 <div><h3>Levantamiento y planta de distribución</h3><p>Medición del inmueble en sitio cuando no hay planos o no coinciden con lo construido, y distribución de ambientes.</p></div>
