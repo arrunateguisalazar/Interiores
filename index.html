@@ -410,7 +410,7 @@ footer{padding:36px max(5vw,16px);color:var(--mute);font-size:14px;display:flex;
 <div><h3>Expediente ITSE</h3><p>Plan de seguridad, cálculo de aforo, planos de instalaciones eléctricas, señalización y rutas de evacuación del establecimiento.</p></div>
 </div>
 </div>
-<div class="ctas"><a class="btn brief-link" data-pre="Diseño de interiores" href="#contacto">Cotizar planos</a><a class="btn line" href="#ambientes">Ver plano en 3D</a></div>
+<div class="ctas"><a class="btn brief-link" data-pre="Diseño de interiores" href="#contacto">Cotizar planos</a><a class="btn line" href="#visor" id="ver3d">Ver plano en 3D</a></div>
 </div></section>
 
 
@@ -563,6 +563,7 @@ markRail(-1);
 document.getElementById('prev').addEventListener('click',()=>goRoom(curRoom-1));
 document.getElementById('next').addEventListener('click',()=>goRoom(curRoom+1));
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>goRoom(+b.dataset.go)));
+document.getElementById('ver3d').addEventListener('click',e=>{e.preventDefault();const b=reduce?'auto':'smooth';if(mq.matches){document.getElementById('visor').scrollIntoView({behavior:b,block:'start'});goRoom(0)}else{const st=document.getElementById('ambientes');scrollTo({top:st.getBoundingClientRect().top+scrollY+(st.offsetHeight-innerHeight)/2,behavior:b});setTimeout(()=>goRoom(0),reduce?50:1100)}});
 document.getElementById('verviv').addEventListener('click',e=>{if(!mq.matches){e.preventDefault();document.getElementById('ambientes').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'})}});
 {let sx=0,sy=0;const area=document.querySelector('.steps');
  area.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
